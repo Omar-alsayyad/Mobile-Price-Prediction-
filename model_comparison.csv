@@ -1,0 +1,4 @@
+Model,Accuracy
+Random Forest Feature Selection,0.8827930174563591
+Random Forest Baseline,0.85785536159601
+Random Forest PCA,0.6633416458852868

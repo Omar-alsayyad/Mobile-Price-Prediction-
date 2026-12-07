@@ -1,0 +1,23 @@
+{
+    "training_rows_after_cleaning": 2001,
+    "training_rows_used": 1600,
+    "validation_rows_used": 401,
+    "features_before_reduction": 20,
+    "features_after_selection": 10,
+    "pca_components": 18,
+    "pca_explained_variance": 0.9600683088859435,
+    "model_results": [
+        {
+            "Model": "Random Forest Baseline",
+            "Accuracy": 0.85785536159601
+        },
+        {
+            "Model": "Random Forest Feature Selection",
+            "Accuracy": 0.8827930174563591
+        },
+        {
+            "Model": "Random Forest PCA",
+            "Accuracy": 0.6633416458852868
+        }
+    ]
+}
